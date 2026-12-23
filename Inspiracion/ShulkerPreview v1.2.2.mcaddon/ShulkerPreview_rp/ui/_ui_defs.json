@@ -1,0 +1,7 @@
+{
+    "ui_defs": [
+        "ui/bp/shulkerpreview/shulkerpreview.json",
+        "ui/bp/shulkerpreview/common.json",
+        "ui/bp/shulkerpreview/data.json"
+    ]
+}

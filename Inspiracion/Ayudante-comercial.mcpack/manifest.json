@@ -1,0 +1,51 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Ayudante comercial",
+		"description": "Bedrock Tweaks §aResource Packs§r\n§6GUI§r\n  Trading Helper",
+		"uuid": "c405beee-2dab-44bc-81d4-eff4a77d7b69",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"min_engine_version": [
+			1,
+			26,
+			20
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "8abe5937-a242-4403-9916-04d441328a33",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"metadata": {
+		"authors": [
+			"VanillaTweaks",
+			"BedrockTweaks"
+		],
+		"generated_with": {
+			"bedrock_tweaks": [
+				"5.2.7"
+			]
+		},
+		"url": "https://bedrocktweaks.net/download/c5edb3ff-d4ac-4913-853d-b9a5f645c92b/Ayudante-comercial.mcpack",
+		"selected_packs": {
+			"combinations": [],
+			"gui": [
+				"trading_helper"
+			]
+		}
+	},
+	"dependencies": [],
+	"capabilities": [
+		"pbr"
+	]
+}

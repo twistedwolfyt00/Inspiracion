@@ -1,0 +1,128 @@
+{
+  "namespace": "SHULKERPREVIEW_data",
+  "check_if_shulker": {
+    "type": "panel",
+    "bindings": [
+      {
+        "binding_type": "collection_details",
+        "binding_collection_name": "bundle_items"
+      },
+      {
+        "binding_name": "#item_storage_current_amount",
+        "binding_type": "collection",
+        "binding_condition": "always",
+        "binding_collection_name": "bundle_items"
+      },
+      {
+        "binding_name": "#selected_item_storage_current_amount"
+      },
+
+      {
+        "source_property_name": "(#item_storage_current_amount < -10)",
+        "target_property_name": "#is_shulker",
+        "binding_type": "view"
+      },
+
+      {
+        "source_property_name": "(#selected_item_storage_current_amount < -10)",
+        "target_property_name": "#is_holding_shulker",
+        "binding_type": "view"
+      }
+    ]
+  },
+  "get_id": {
+    "type": "panel",
+    "property_bag": {
+      "#id_1": "undyed",
+      "#id_2": "black",
+      "#id_3": "blue",
+      "#id_4": "brown",
+      "#id_5": "cyan",
+      "#id_6": "gray",
+      "#id_7": "green",
+      "#id_8": "light_blue",
+      "#id_9": "lime",
+      "#id_10": "magenta",
+      "#id_11": "orange",
+      "#id_12": "pink",
+      "#id_13": "purple",
+      "#id_14": "red",
+      "#id_15": "silver",
+      "#id_16": "white",
+      "#id_17": "yellow"
+    },
+    "bindings": [
+      {
+        "binding_name": "#bundle_name"
+      },
+      {
+        "binding_type": "collection_details",
+        "binding_condition": "visible",
+        "binding_collection_name": "bundle_items"
+      },
+      {
+        // "source_control_name": "IS_SHULKER",
+        "binding_name": "#is_container_screen",
+        "binding_name_override": "#visible"
+      },
+      {
+        "binding_name": "#inventory_stack_count",
+        "binding_type": "collection",
+        "binding_collection_name": "bundle_items",
+        "binding_condition": "visible"
+      },
+      {
+        "source_property_name": "((#inventory_stack_count - '§r' - '§f') + ((#inventory_stack_count = '') * 1))",
+        "target_property_name": "#shulker_id",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "('%.9s' * #bundle_name)",
+        "target_property_name": "#text_start",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(1 + ((#text_start = '§o§f§0') * 1) + ((#text_start = '§o§f§1') * 2) + ((#text_start = '§o§f§n') * 3) + ((#text_start = '§o§f§3') * 4) + ((#text_start = '§o§f§8') * 5) + ((#text_start = '§o§f§2') * 6) + ((#text_start = '§o§f§9') * 7) + ((#text_start = '§o§f§a') * 8) + ((#text_start = '§o§f§5') * 9) + ((#text_start = '§o§f§6') * 10) + ((#text_start = '§o§f§d') * 11) + ((#text_start = '§o§f§u') * 12) + ((#text_start = '§o§f§4') * 13) + ((#text_start = '§o§f§7') * 14) + ((#text_start = '§o§f§f') * 15) + ((#text_start = '§o§f§e') * 16))",
+        "target_property_name": "#text_id",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#text_id > 1)",
+        "target_property_name": "#use_text_id",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "((#shulker_id * (not #use_text_id)) + (#text_id * #use_text_id))",
+        "target_property_name": "#id",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "('#id_' + #id)",
+        "target_property_name": "#id_color",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "('textures/bp/ui/preview/preview_shulker_' + #id_color)",
+        "target_property_name": "#shulker_texture",
+        "binding_type": "view"
+      }
+    ]
+  },
+  "data": {
+    "type": "collection_panel",
+    "collection_name": "bundle_items",
+    "layer": 10,
+    "controls": [
+      {
+        "IS_SHULKER@check_if_shulker": {
+          "collection_index": 29
+        }
+      },
+      {
+        "SHULKER_DATA@get_id": {
+          "collection_index": 28
+        }
+      }
+    ]
+  }
+}

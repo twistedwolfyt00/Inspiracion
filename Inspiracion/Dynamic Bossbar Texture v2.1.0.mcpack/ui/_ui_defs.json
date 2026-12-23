@@ -1,0 +1,6 @@
+{
+  "ui_defs": [
+    "ui/.ui_assets/.screens/.hud/boss_percent.json",
+    "ui/.ui_assets/.screens/.hud/bossbar.json"
+  ]
+}

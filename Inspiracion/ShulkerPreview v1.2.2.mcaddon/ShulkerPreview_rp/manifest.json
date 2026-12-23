@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "ShulkerPreview 1.2.2",
+    "description": "Adds tooltip for shulker boxes that displays their contents. Made with a lot of love <3. Version: 1.2.2",
+    "min_engine_version": [1, 21, 90],
+    "uuid": "28935d7b-9280-4693-91e5-f71efdbd02a9",
+    "version": [1, 2, 2]
+  },
+  "metadata": {
+    "product_type": "addon",
+    "authors": ["Schwerty", "Dingsel"]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a477ce8d-e836-45c2-a8b6-b9bc691ad6d1",
+      "version": [1, 2, 2]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "animated_shulker_preview",
+      "name": "Animated Shulker Preview",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "default",
+      "name": "Default",
+      "memory_tier": 0
+    }
+  ],
+
+  "settings": [
+    {
+      "type": "label",
+      "text": "Animated Shulker preview adds a fade in animation to the shulker preview."
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6c1eef61-dd39-4da2-981d-ac3109ae3bc3",
+      "version": [1, 2, 2]
+    }
+  ]
+}

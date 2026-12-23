@@ -1,0 +1,201 @@
+{
+  "namespace": "SHULKERPREVIEW_common",
+  "item": {
+    "anims": "$anims",
+    "animation_reset_name": "button.container_slot_hovered",
+
+    "type": "image",
+    "$stack_count_required": true,
+    "$durability_bar_required": true,
+    "$storage_bar_required": true,
+    "bindings": [
+      {
+        "source_control_name": "SHULKER_DATA",
+        "source_property_name": "#shulker_texture",
+        "target_property_name": "#texture",
+        "binding_type": "view"
+      }
+    ],
+    "texture": "#texture",
+    "uv_size": [18, 18],
+    "uv": [0, 10],
+    "size": [18, 18],
+    "controls": [
+      {
+        "item@common.item_renderer": {
+          "size": [16, 16],
+          "layer": 1
+        }
+      },
+      {
+        "stack_amount@common.stack_count_label": {
+          "layer": 3
+        }
+      },
+      {
+        "durability_bar@common.durability_bar": {
+          "layer": 20
+        }
+      },
+      {
+        "storage_bar@common.storage_bar": {
+          "layer": 20
+        }
+      }
+    ]
+  },
+
+  "header": {
+    "type": "label",
+    "text": "#bundle_name",
+    "bindings": [
+      {
+        "binding_name": "#bundle_name"
+      }
+    ],
+    "shadow": true,
+
+    "controls": [
+      {
+        "bg": {
+          "anims": "$anims",
+          "animation_reset_name": "button.container_slot_hovered",
+          "type": "image",
+          "bindings": [
+            {
+              "source_control_name": "SHULKER_DATA",
+              "source_property_name": "#shulker_texture",
+              "target_property_name": "#texture",
+              "binding_type": "view"
+            }
+          ],
+          "texture": "#texture",
+          "uv_size": [10, 10],
+          "nineslice_size": 4,
+          "size": ["100% + 12px", "100% + 4px"],
+          "layer": -2,
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle"
+        }
+      }
+    ],
+    "offset": [15, 0],
+    "max_size": [120, 10],
+    "anchor_from": "top_left",
+    "anchor_to": "left_middle",
+    "layer": 10
+  },
+
+  "ShulkerPreview_cursor": {
+    // "$anims|default": ["@SHULKERPREVIEW.cursor_alpha_in"],
+    // "anims": [
+    //   "@SHULKERPREVIEW.cursor_offset_in",
+    //   "@SHULKERPREVIEW.cursor_alpha_in"
+    // ],
+    "$anims|default": [],
+    "anims": [],
+    "animation_reset_name": "button.container_slot_hovered",
+    "type": "image",
+    "size": ["100%cm + 14px", "100%cm + 14px"],
+    "nineslice_size": 4,
+    "offset": [0, -6],
+    "layer": 32,
+    "bindings": [
+      {
+        "binding_name": "#bundle_name"
+      },
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "#is_shulker",
+        "target_property_name": "#is_shulker",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#is_shulker and (not (#bundle_name = '')))",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      },
+      {
+        "source_control_name": "SHULKER_DATA",
+        "source_property_name": "#shulker_texture",
+        "target_property_name": "#texture",
+        "binding_type": "view"
+      }
+    ],
+
+    "texture": "#texture",
+    "uv_size": [10, 10],
+    "uv": [10, 0],
+    "controls": [
+      {
+        "header@SHULKERPREVIEW_common.header": {}
+      },
+      {
+        "grid": {
+          "type": "grid",
+          "size": ["100%c", "100%c"],
+
+          "$item_collection_name": "bundle_items",
+          "collection_name": "$item_collection_name",
+          "grid_dimensions": [9, 3],
+          "grid_item_template": "SHULKERPREVIEW_common.item"
+        }
+      }
+    ]
+  },
+
+  "ShulkerPreview": {
+    "$anims|default": ["@SHULKERPREVIEW.touch_fade_out"],
+    "anims": [
+      "@SHULKERPREVIEW.touch_fade_out"
+    ],
+    "animation_reset_name": "button.container_slot_hovered",
+    "type": "image",
+    "size": ["100%cm + 14px", "100%cm + 14px"],
+    "nineslice_size": 4,
+    "offset": [0, -6],
+    "layer": 32,
+    "bindings": [
+      {
+        "binding_name": "#bundle_name"
+      },
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "#is_shulker",
+        "target_property_name": "#is_shulker",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#is_shulker and (not (#bundle_name = '')))",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      },
+      {
+        "source_control_name": "SHULKER_DATA",
+        "source_property_name": "#shulker_texture",
+        "target_property_name": "#texture",
+        "binding_type": "view"
+      }
+    ],
+
+    "texture": "#texture",
+    "uv_size": [10, 10],
+    "uv": [10, 0],
+    "controls": [
+      {
+        "header@SHULKERPREVIEW_common.header": {}
+      },
+      {
+        "grid": {
+          "type": "grid",
+          "size": ["100%c", "100%c"],
+
+          "$item_collection_name": "bundle_items",
+          "collection_name": "$item_collection_name",
+          "grid_dimensions": [9, 3],
+          "grid_item_template": "SHULKERPREVIEW_common.item"
+        }
+      }
+    ]
+  }
+}

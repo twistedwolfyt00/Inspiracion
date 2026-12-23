@@ -1,0 +1,47 @@
+/*
+Code by @Dimzcraft.
+(c) Don't use any Code without permission
+*/
+{
+  "format_version": 2,
+  "header": {
+    "name": "Chunk Viewer §7v2.0.2§r",
+    "description": "By Dimzcraft. [v1.21+].\nDownload §l§ahttps://dimzproject.my.id/§r§f\nUsing direct links is prohibited, §cI will takedown videos that use direct links!!",
+    "uuid":"7e513db2-13ea-4c9f-94b2-fbf96990ed11",
+    "version": [ 2, 0, 2 ],
+    "min_engine_version": [ 1, 20, 0 ]
+  },
+  
+  "modules": [
+    {
+      "description": " ",
+      "type": "resources",
+      "uuid": "c707abf7-1cff-42e3-a86e-fec3426bbe1a",
+      "version": [ 1, 0, 0 ]
+    }
+  ],
+  
+  "subpacks": [
+    {
+      "folder_name": "old_background",
+      "name": "Old Background",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "hotbar_background",
+      "name": "Hotbar Background",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "default",
+      "name": "Default Background",
+      "memory_tier": 0
+    }
+  ],
+  
+  "metadata": {
+    "authors": [ "Dimzcraft" ],
+    "license": "Do not claim any code in this resource pack. Don't share direct links, I'm always monitoring, I'll takedown your video if you don't comply.",
+    "url": "https://youtube.com/@Dimz_craft"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "bundle_cursor_tooltip": {
+    "bindings": [
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "(not #is_shulker)",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      }
+    ]
+  },
+  "bundle_touch_tooltip": {
+    "bindings": [
+      {
+        "binding_name": "#show_bundle_tooltip_pocket"
+      },
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "(not #is_shulker)",
+        "target_property_name": "#isnt_shulker",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#show_bundle_tooltip_pocket and #isnt_shulker)",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      }
+    ]
+  },
+  "namespace": "gameplay"
+}

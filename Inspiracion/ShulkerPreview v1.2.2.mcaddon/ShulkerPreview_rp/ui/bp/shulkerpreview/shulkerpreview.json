@@ -1,0 +1,115 @@
+{
+  "namespace": "SHULKERPREVIEW",
+
+  "cursorPreview": {
+    "type": "custom",
+    "renderer": "bundle_tooltip_renderer",
+    "size": ["100%cm", "100%cm"],
+    "layer": 20,
+    "bindings": [
+      {
+        "binding_name": "#show_bundle_tooltip_pocket"
+      },
+      {
+        "binding_name": "#is_container_screen"
+      },
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "#is_shulker",
+        "target_property_name": "#is_shulker",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#is_container_screen and not #show_bundle_tooltip_pocket and #is_shulker)",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      }
+    ],
+    "controls": [
+      {
+        "shulkerPreviewHandler@SHULKERPREVIEW_common.ShulkerPreview_cursor": {}
+      }
+    ]
+  },
+
+  "cursor_offset_in": {
+    "anim_type": "offset",
+    "duration": 0.3,
+    "from": [0, 10],
+    "to": [0, 0],
+    "easing": "out_cubic"
+  },
+
+  "cursor_alpha_in": {
+    "anim_type": "alpha",
+    "duration": 0.15,
+    "from": 0,
+    "to": 1
+  },
+
+  "touch_fade_out": {
+    "anim_type": "alpha",
+    "duration": 1.5,
+    "from": 1,
+    "to": 1,
+    "next": "@SHULKERPREVIEW.touch_fade_out_alpha"
+  },
+
+  "touch_fade_out_alpha": {
+    "anim_type": "alpha",
+    "from": 1,
+    "to": 0.6,
+    "duration": 0.4
+  },
+
+  "touchPreview": {
+    "type": "panel",
+    "size": ["100%cm", "100%cm"],
+    "layer": 20,
+    "offset": [0, "-36px"],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "bindings": [
+      {
+        "binding_name": "#show_bundle_tooltip_pocket"
+      },
+      {
+        "binding_name": "#is_container_screen"
+      },
+      {
+        "source_control_name": "IS_SHULKER",
+        "source_property_name": "#is_shulker",
+        "target_property_name": "#is_shulker",
+        "binding_type": "view"
+      },
+      {
+        "source_property_name": "(#is_container_screen and #show_bundle_tooltip_pocket and #is_shulker)",
+        "target_property_name": "#visible",
+        "binding_type": "view"
+      }
+    ],
+    "$anims": ["@SHULKERPREVIEW.touch_fade_out"],
+    "controls": [
+      {
+        "shulkerPreviewHandler@SHULKERPREVIEW_common.ShulkerPreview": {
+          "offset": [0, 0]
+        }
+      }
+    ]
+  },
+
+  "screenPanelMods": {
+    "type": "panel",
+    "controls": [
+      {
+        "data@SHULKERPREVIEW_data.data": {}
+      },
+      {
+        "cursor@cursorPreview": {}
+      },
+      {
+        "touch@touchPreview": {}
+      }
+    ]
+  }
+}

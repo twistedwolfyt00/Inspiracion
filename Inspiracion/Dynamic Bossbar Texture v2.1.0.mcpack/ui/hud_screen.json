@@ -1,0 +1,233 @@
+{
+  "boss_health_panel": {
+    "controls": [
+      {
+        "boss_name@boss_name_panel": {}
+      },
+      {
+        "ender_dragon_progress_bar_for_collections@bossbar.ender_dragon_progress_bar_for_collections": {
+          "offset": [
+            0,
+            10
+          ],
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§1§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "wither_progress_bar_for_collections@bossbar.wither_progress_bar_for_collections": {
+          "offset": [
+            0,
+            10
+          ],
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§0§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "raid_progress_bar_for_collections@bossbar.raid_progress_bar_for_collections": {
+          "offset": [
+            0,
+            10
+          ],
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§2§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "progress_bar_for_collections@common.progress_bar_for_collections": {
+          "offset": [
+            0,
+            10
+          ],
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#bossName-'§0§r'-'§1§r'-'§2§r')=#bossName)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "boss_name_panel": {
+    "controls": [
+      {
+        "ender_dragon_boss_name": {
+          "type": "label",
+          "text": "#bossName",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "shadow": true,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§1§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "offset": [
+            0,
+            16
+          ]
+        }
+      },
+      {
+        "wither_boss_name": {
+          "type": "label",
+          "text": "#bossName",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "shadow": true,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§0§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0,
+            2.5
+          ]
+        }
+      },
+      {
+        "raid_boss_name": {
+          "type": "label",
+          "text": "#bossName",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "shadow": true,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not((#bossName-§2§r)=#bossName))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1.0,
+            0.2,
+            0.2
+          ],
+          "offset": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "ender_dragon_health_progres@boss_percent.ender_dragon_health_progress": {
+          "offset": [
+            0,
+            17
+          ]
+        }
+      },
+      {
+        "wither_health_progress@boss_percent.wither_health_progress": {
+          "offset": [
+            0,
+            2.5
+          ]
+        }
+      },
+      {
+        "raid_health_progress@boss_percent.raid_health_progress": {
+          "offset": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "boss_name": {
+          "type": "label",
+          "color": "$boss_name_text_color",
+          "text": "#bossName",
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "shadow": true,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#bossName-'§0§r'-'§1§r'-'§2§r')=#bossName)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "offset": [
+      0,
+      -2
+    ]
+  }
+}

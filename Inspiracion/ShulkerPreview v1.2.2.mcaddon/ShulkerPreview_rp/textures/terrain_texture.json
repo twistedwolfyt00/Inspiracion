@@ -1,0 +1,59 @@
+{
+    "num_mip_levels": 4,
+    "padding": 8,
+    "texture_name": "atlas.terrain",
+    "resource_pack_name": "ShulkerPreview",
+    "texture_data": {
+        "shulker_preview_undyed_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_undyed"
+        },
+        "shulker_preview_black_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_black"
+        },
+        "shulker_preview_blue_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_blue"
+        },
+        "shulker_preview_brown_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_brown"
+        },
+        "shulker_preview_cyan_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_cyan"
+        },
+        "shulker_preview_gray_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_gray"
+        },
+        "shulker_preview_green_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_green"
+        },
+        "shulker_preview_light_blue_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_light_blue"
+        },
+        "shulker_preview_lime_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_lime"
+        },
+        "shulker_preview_magenta_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_magenta"
+        },
+        "shulker_preview_orange_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_orange"
+        },
+        "shulker_preview_pink_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_pink"
+        },
+        "shulker_preview_purple_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_purple"
+        },
+        "shulker_preview_red_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_red"
+        },
+        "shulker_preview_light_gray_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_silver"
+        },
+        "shulker_preview_white_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_white"
+        },
+        "shulker_preview_yellow_shulker_box": {
+            "textures": "textures/entity/shulker/shulker_yellow"
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "ShulkerPreview 1.2.2",
+        "description": "Adds tooltip for shulker boxes that displays their contents. Made with a lot of love <3. Version: 1.2.2",
+        "min_engine_version": [1, 21, 90],
+        "uuid": "6c1eef61-dd39-4da2-981d-ac3109ae3bc3",
+        "version": [1, 2, 2]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "5c314e57-af48-46c5-8c03-973895558d4c",
+            "version": [1, 2, 2]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "9c4bfecd-d5fb-4cc1-ad44-202230face0a",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "metadata": {
+        "product_type": "addon",
+        "authors": ["Schwerty", "Dingsel"]
+    },
+    "dependencies": [
+        {
+            "uuid": "28935d7b-9280-4693-91e5-f71efdbd02a9",
+            "version": [1, 2, 2]
+        },
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.8.0"
+        },
+        {
+            "module_name": "@minecraft/server-ui",
+            "version": "2.1.0"
+        }
+    ]
+}

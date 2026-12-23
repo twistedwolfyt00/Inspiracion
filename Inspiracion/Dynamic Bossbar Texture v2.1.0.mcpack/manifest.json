@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "By Bruhh69.\n\nSharing this Pack using download link §eOther Than MCPEDL, ModBay, Or CurseForge§r from §ethe Ceator§r are §cProhibited§r",
+    "name": "Dynamic Bossbar Texture v2.1.0",
+    "uuid": "7589f13c-b800-4544-8462-a0a29b422d21",
+    "version": [
+      2,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ee0cb730-bf69-4788-be3e-3b98c3c8b16f",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+v0.0.2
+- fix direction
+v2.0.0
+- improve code
+- added chunk slime, area up to 43000x43000 / 2688x2688 chunk / from coordinates -21.000, -21000 to 21.000, 21000
+- added map expand feature
+v2.0.1
+- add new subpack "Hotbar Background"
+v2.0.2
+- Updated to be compatible with Better Days Played

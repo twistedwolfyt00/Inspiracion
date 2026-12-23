@@ -1,0 +1,3 @@
+-credits-
+
+ZackyProYT (https://m.youtube.com/@zackyproyt) - for improving debug screen, xp percentage, xp indicator, rgb crosshair, ratio to percent template.

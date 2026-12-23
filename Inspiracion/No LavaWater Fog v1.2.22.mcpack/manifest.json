@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "No Lava&Water Fog v1.2.22",
+    "description": "By Bruhh69.\n\nSharing this Pack using download link §eOther Than MCPEDL, ModBay, Or Lootlink§r from §ethe Ceator§r are §cProhibited§r",
+    "uuid": "51911aaa-bc12-4daf-9fb9-c6aa1cb08114",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b692c986-28e2-81c9-cea8-708aa89f19d2",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
